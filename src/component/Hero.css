@@ -1487,15 +1487,16 @@
 }
 
 .footer-col p {
-  font-size: 18px;
+  font-size: 15px;
   line-height: 1.5rem;
 }
 
 /* Logo size */
 .footer-logo img {
-  width: 140px;
-  height: 80px;
-  margin-top: -30px;
+  width: 120px;
+  height: 60px;
+  margin-top: 0px;
+  margin-bottom: 10px;
 }
 
 /* Reduce gap between logo and text */
@@ -1611,7 +1612,7 @@
 
   .footer-col p,
   .footer-col ul li {
-    font-size: 15px;
+    font-size: 12px;
   }
 
   .social-icon {
