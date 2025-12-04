@@ -9,7 +9,7 @@
 /* NAVBAR */
 .navbar {
   width: 100%;
-  padding: 10px 0;
+  padding: 10px 20px;
   background: #fff;
   position: absolute;
   top: 0;
@@ -19,8 +19,8 @@
 }
 
 .nav-container {
-  width: 90%;
-  max-width: 1250px;
+  width: 100%;
+  max-width: 1350px;
   margin: auto;
   display: flex;
   align-items: center;
@@ -29,7 +29,7 @@
 
 .logo img {
   margin-top: -10px;
-  margin-left: -50px;
+  margin-left: 10px;
   height: 60px;
   width: auto;
 }

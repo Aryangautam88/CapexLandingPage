@@ -44,10 +44,10 @@ const Hero = () => {
 
     // -------------------------- WORK PROCESS STEPS --------------------------
     const steps = [
-        { id: "01", title: "Consultation", icon: "💼", desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit" },
-        { id: "02", title: "Strategy", icon: "💡", desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit" },
-        { id: "03", title: "Implementation", icon: "📚", desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit" },
-        { id: "04", title: "Final Result", icon: "😊", desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit" }
+        { id: "01", title: "Consultation", icon: "💼", desc: "We study market trends and news to spot the best trading opportunities." },
+        { id: "02", title: "Strategy", icon: "💡", desc: "We build a clear trading plan with defined entry, exit, and risk rules." },
+        { id: "03", title: "Implementation", icon: "📚", desc: "We execute trades in real time with accuracy and speed." },
+        { id: "04", title: "Final Result", icon: "😊", desc: "We track performance and share transparent reports for improvement." }
     ];
 
     const faqData = [
