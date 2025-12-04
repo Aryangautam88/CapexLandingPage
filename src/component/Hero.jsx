@@ -82,7 +82,7 @@ const Hero = () => {
     return (
         <>
             {/* NAVBAR */}
-            <nav className="navbar">
+            <nav className="navbar" id="home">
                 <div className="nav-container">
 
                     {/* LOGO */}
@@ -287,7 +287,7 @@ const Hero = () => {
                             defining and  1984.
                         </p>
 
-                        <button className="read-btn">Read More</button>
+                        <button className="read-btn">Start Today</button>
                     </div>
                 </div>
             </section>

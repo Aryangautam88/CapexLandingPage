@@ -346,7 +346,7 @@
 
 @media (max-width: 1400px){
   .hero-left{
-   padding-left: 30px;
+   /* padding-left: 30px; */
   }
 }
 
@@ -703,7 +703,8 @@
 .work-process-section {
   text-align: center;
   padding: -30px 20px 60px 30px;
-  margin-bottom: 120px;
+  margin-bottom: 50px;
+  margin-top: -50px;
 }
 
 .sub-heading {
@@ -767,6 +768,7 @@
   width: 22%;
   min-width: 220px;
   position: relative;
+  padding: 20px;
 }
 
 .process-box h3 {
@@ -793,7 +795,7 @@
 
 @media (max-width: 900px) {
   .process-container {
-    gap: 60px;
+    gap: 0px;
   }
 
   .divider {
@@ -1068,7 +1070,7 @@
 
 .services-section {
   width: 100%;
-  padding: 0px 20px 140px;
+  padding: 0px 30px 140px;
   
   position: relative;
   overflow: hidden;
