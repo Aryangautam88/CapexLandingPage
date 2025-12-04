@@ -1067,6 +1067,12 @@
   }
   
 }
+.arc-wrapper,
+.arc,
+.service-icon {
+  pointer-events: none;
+}
+
 
 .services-section {
   width: 100%;

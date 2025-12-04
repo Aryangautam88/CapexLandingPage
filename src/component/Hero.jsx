@@ -119,7 +119,7 @@ const Hero = () => {
                     </ul>
 
                     {/* GREEN BUTTON - DESKTOP */}
-                    <a  onClick={() => setIsOpen(true)} className="nav-btn desktop-btn">
+                    <a onClick={() => setIsOpen(true)} className="nav-btn desktop-btn">
                         Contact Us
                     </a>
                 </div>
@@ -144,7 +144,7 @@ const Hero = () => {
                             to achieve in life and devising a plan for your finances.
                         </p>
 
-                        <a onClick={() => setIsOpen(true)}  className="btn-primary">
+                        <a onClick={() => setIsOpen(true)} className="btn-primary">
                             Get Free Trial
                         </a>
                     </div>
@@ -229,7 +229,7 @@ const Hero = () => {
                 </div>
 
                 <div className="services-content">
-                    <h4 className="small-title">Our services</h4>
+                    <h4 className="small-title">Our Services</h4>
 
                     <h2 className="main-title">
                         Always we offer the best <br /> services for success!
@@ -287,7 +287,9 @@ const Hero = () => {
                             defining and  1984.
                         </p>
 
-                        <button className="read-btn">Start Today</button>
+                        <button className="read-btn" onClick={() => setIsOpen(true)}>
+                            Start Today
+                        </button>
                     </div>
                 </div>
             </section>
