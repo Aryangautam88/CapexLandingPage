@@ -52,7 +52,7 @@ const Hero = () => {
 
     const faqData = [
         {
-            question: "What services does your trading platform provide?",
+            question: "What services does your platform do?",
             answer:
                 "We offer equity trading, commodities, derivatives, automated trading tools, real-time market data, portfolio tracking, and investment advisory support.",
         },
@@ -67,7 +67,7 @@ const Hero = () => {
                 "Simply create an account, complete the KYC verification, add funds using your preferred method, and start trading using our intuitive dashboard.",
         },
         {
-            question: "What should I do if I face a transaction or withdrawal issue?",
+            question: "What should I do if I face a transaction issue?",
             answer:
                 "You can raise a support ticket or contact our 24/7 support team. Most issues are resolved within a few hours depending on the verification stage.",
         },
@@ -151,7 +151,7 @@ const Hero = () => {
 
                     {/* RIGHT */}
                     <div className="hero-right">
-                        <img src="lef.avif" alt="Consultant" className="hero-img" />
+                        <img src="bgm9.avif" alt="Consultant" className="hero-img" />
                     </div>
                 </div>
             </section>
@@ -174,7 +174,7 @@ const Hero = () => {
             </div>
 
             {/* ABOUT SECTION */}
-            <section className="about-section">
+            <section className="about-section1">
                 <div className="about-container">
 
                     {/* LEFT IMAGES */}
