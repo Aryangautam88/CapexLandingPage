@@ -429,7 +429,7 @@ const Hero = () => {
                         <h3 className="footer-title">Contact</h3>
                         <p>(+91) 98765-43210</p>
                         <p>support@tradepro.com</p>
-                        <p>www.currencyopt.com</p>
+                        <p>www.capexglobalsolution.com</p>
                     </div>
 
 
